@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zak Haircut Barbershop — Modern barbershop in Vancouver. Expert fades, beard trims & premium styling at 5170 Victoria Dr. Call (604) 558-1040.">
+  <title>Zak Haircut Barbershop – Vancouver</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ──────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="Zak Haircut Barbershop home">
+        <span class="navbar__logo-primary">ZAK HAIRCUT</span>
+        <span class="navbar__logo-sub">BARBERSHOP · VANCOUVER</span>
+      </a>
+      <ul class="navbar__links" role="list">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery"  class="nav-link">Gallery</a></li>
+        <li><a href="#reviews"  class="nav-link">Reviews</a></li>
+        <li><a href="#hours"    class="nav-link">Hours</a></li>
+        <li><a href="tel:+16045581040" class="navbar__cta">Book Now</a></li>
+      </ul>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer__close" id="drawer-close" aria-label="Close menu">&#x2715;</button>
+    <nav class="drawer__nav">
+      <a href="#about"    class="drawer__link">About</a>
+      <a href="#services" class="drawer__link">Services</a>
+      <a href="#gallery"  class="drawer__link">Gallery</a>
+      <a href="#reviews"  class="drawer__link">Reviews</a>
+      <a href="#hours"    class="drawer__link">Hours</a>
+      <a href="tel:+16045581040" class="drawer__cta">Book Now</a>
+    </nav>
+  </div>
+  <div class="drawer__overlay" id="drawer-overlay"></div>
+
+  <!-- ── HERO ────────────────────────────────────────────── -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <div class="hero__bg" role="img" aria-label="Barbershop interior"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Modern Barbershop · Vancouver, BC</p>
+      <h1 class="hero__title">
+        <span class="hero__title-outline">ZAK</span>
+        <span class="hero__title-solid">HAIRCUT</span>
+      </h1>
+      <p class="hero__tagline">Expert fades, beard trims &amp; premium styling<br>at 5170 Victoria Drive, Vancouver.</p>
+      <div class="hero__actions">
+        <a href="tel:+16045581040" class="btn btn--primary">Book Appointment</a>
+        <a href="#services" class="btn btn--ghost">Our Services</a>
+      </div>
+      <div class="hero__meta">
+        <span class="hero__stars">★★★★★</span>
+        <span class="hero__rating">5.0 · 33 reviews</span>
+        <span class="hero__sep">·</span>
+        <span class="hero__access">♿ Accessible</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-hint__line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ────────────────────────────────────────────── -->
+  <section class="section" id="about" aria-label="About">
+    <div class="section__inner about__inner">
+      <div class="about__text reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Precision.<br>Passion.<br>Vancouver.</h2>
+        <p class="about__body">
+          Zak Haircut has been crafting sharp looks for Vancouver's finest since day one.
+          Whether it's a high fade, a clean line-up, or a full beard reshape — our barbers
+          deliver every time with professional skill and a personal touch.
+        </p>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num">5.0</span>
+            <span class="stat__label">Star Rating</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">33+</span>
+            <span class="stat__label">Happy Clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">7</span>
+            <span class="stat__label">Days a Week</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__img reveal" style="transition-delay:0.15s">
+        <img src="assets/tools.png" alt="Barber tools" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ──────────────────────────────────────────── -->
+  <section class="section section--dark" id="services" aria-label="Services">
+    <div class="section__inner">
+      <p class="section-eyebrow reveal">What We Offer</p>
+      <h2 class="section-title reveal" style="transition-delay:0.1s">Our Services</h2>
+
+      <div class="services__grid">
+
+        <!-- Featured card (spans 2 cols) -->
+        <article class="service-card service-card--featured reveal" style="transition-delay:0.08s">
+          <img src="assets/service-haircut.jpg" alt="Men's Haircut" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <span class="service-card__tag">Most Popular</span>
+            <h3 class="service-card__name">Men's Haircut</h3>
+            <p class="service-card__desc">Clean, precise cuts tailored to your style.</p>
+            <span class="service-card__price">$35</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay:0.14s">
+          <img src="assets/service-fade.jpg" alt="High Fade" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <h3 class="service-card__name">High Fade</h3>
+            <span class="service-card__price">$40</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay:0.20s">
+          <img src="assets/service-beard.jpg" alt="Beard Trim" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <h3 class="service-card__name">Beard Trim &amp; Shape</h3>
+            <span class="service-card__price">$20</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay:0.26s">
+          <img src="assets/service-combo.jpg" alt="Haircut + Beard Combo" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <span class="service-card__tag">Best Value</span>
+            <h3 class="service-card__name">Haircut + Beard Combo</h3>
+            <span class="service-card__price">$55</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay:0.32s">
+          <img src="assets/service-shapeup.jpg" alt="Line-Up" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <h3 class="service-card__name">Line-Up / Edge Up</h3>
+            <span class="service-card__price">$25</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay:0.38s">
+          <img src="assets/service-kids.jpg" alt="Kids Haircut" class="service-card__img" loading="lazy">
+          <div class="service-card__overlay">
+            <h3 class="service-card__name">Kids Haircut</h3>
+            <span class="service-card__price">$25</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="services__cta reveal" style="transition-delay:0.44s">
+        <a href="tel:+16045581040" class="btn btn--primary btn--lg">Book Your Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ──────────────────────────────────────────────── -->
+  <section class="section section--alt" id="gallery" aria-label="Gallery">
+    <div class="section__inner">
+      <p class="section-eyebrow reveal">Our Work</p>
+      <h2 class="section-title reveal" style="transition-delay:0.1s">Fresh Cuts</h2>
+
+      <div class="carousel reveal" style="transition-delay:0.18s" aria-label="Haircut gallery">
+        <div class="carousel__track" id="carouselTrack">
+          <div class="carousel__slide">
+            <img src="assets/gallery-1.jpg" alt="Haircut 1" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/gallery-2.jpg" alt="Haircut 2" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/gallery-3.jpg" alt="Haircut 3" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/gallery-4.jpg" alt="Haircut 4" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/gallery-5.jpg" alt="Haircut 5" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/gallery-6.jpg" alt="Haircut 6" loading="lazy">
+          </div>
+        </div>
+
+        <button class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Previous slide">&#8592;</button>
+        <button class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Next slide">&#8594;</button>
+
+        <div class="carousel__dots" id="carouselDots" role="tablist"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REVIEWS ───────────────────────────────────────────── -->
+  <section class="section" id="reviews" aria-label="Reviews">
+    <div class="section__inner">
+      <p class="section-eyebrow reveal">Client Reviews</p>
+      <h2 class="section-title reveal" style="transition-delay:0.1s">What Clients Say</h2>
+      <div class="reviews__grid">
+        <blockquote class="review-card reveal" style="transition-delay:0.05s">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Great cut by Zak. Got a high fade and a line up today. Very detailed and super professional. I would definitely recommend and come back."</p>
+          <footer class="review-card__author">— Mandeep Manhas</footer>
+        </blockquote>
+        <blockquote class="review-card reveal" style="transition-delay:0.12s">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Provided an exceptional cut to my hair and beard — one of the best barbers I've been to in years!"</p>
+          <footer class="review-card__author">— Tyler Michaloski</footer>
+        </blockquote>
+        <blockquote class="review-card reveal" style="transition-delay:0.19s">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Great haircut by Farhan! Very professional, friendly, and understands exactly what style you want. Clean work and excellent service."</p>
+          <footer class="review-card__author">— Akhil Jacob</footer>
+        </blockquote>
+        <blockquote class="review-card reveal" style="transition-delay:0.26s">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Best service, best price, highly recommended."</p>
+          <footer class="review-card__author">— Pavi Theepan</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOURS ─────────────────────────────────────────────── -->
+  <section class="section section--alt" id="hours" aria-label="Hours and Location">
+    <div class="section__inner hours__inner">
+      <div class="reveal">
+        <p class="section-eyebrow">Visit Us</p>
+        <h2 class="section-title">Hours &amp;<br>Location</h2>
+        <address class="hours__address">
+          5170 Victoria Dr<br>
+          Vancouver, BC V5P 3V2<br>
+          <a href="tel:+16045581040" class="hours__phone">(604) 558-1040</a>
+        </address>
+        <a href="https://maps.google.com/?q=5170+Victoria+Dr+Vancouver+BC"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn--ghost">Get Directions</a>
+      </div>
+      <div class="reveal" style="transition-delay:0.15s">
+        <table class="hours__table" aria-label="Business hours">
+          <tbody>
+            <tr data-day="1"><td>Monday</td>   <td>10:00 AM – 7:30 PM</td></tr>
+            <tr data-day="2"><td>Tuesday</td>  <td>10:00 AM – 7:30 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>10:00 AM – 7:30 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td> <td>10:00 AM – 7:30 PM</td></tr>
+            <tr data-day="5"><td>Friday</td>   <td>10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td> <td>10:00 AM – 7:30 PM</td></tr>
+            <tr data-day="0"><td>Sunday</td>   <td>11:00 AM – 7:30 PM</td></tr>
+          </tbody>
+        </table>
+        <p class="hours__note">* Hours may differ on holidays.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BOOKING ────────────────────────────────────────────── -->
+  <section class="section booking" id="booking" aria-label="Book an appointment">
+    <div class="section__inner booking__inner reveal">
+      <p class="section-eyebrow">Ready?</p>
+      <h2 class="booking__title">Your Best Look<br><em>Starts Here.</em></h2>
+      <p class="booking__sub">Walk in or call ahead — we're open 7 days a week.</p>
+      <a href="tel:+16045581040" class="btn btn--primary btn--lg">Call (604) 558-1040</a>
+      <p class="booking__addr">
+        5170 Victoria Dr, Vancouver, BC ·
+        <a href="https://maps.google.com/?q=5170+Victoria+Dr+Vancouver+BC"
+           target="_blank" rel="noopener noreferrer">View on Maps</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__logo">ZAK HAIRCUT</p>
+      <p class="footer__tagline">Modern Barbershop · Vancouver, BC</p>
+      <p class="footer__copy">&copy; <span id="year"></span> Zak Haircut Barbershop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
